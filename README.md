@@ -13,6 +13,9 @@
 - 🛠️ 基于官方.NET转换器，转换准确率高
 - 🎯 自动识别文件格式，无需手动选择
 
+## todo
+1.windows平台适配
+
 ## 技术架构
 
 - **前端**: HTML5 + CSS3 + JavaScript (原生)
@@ -23,7 +26,6 @@
 ## 安装和运行
 
 ### 前置要求
-
 1. **Node.js** (版本 >= 14.0.0)
 2. **.NET 8.0 Runtime** (用于运行转换器)
    - macOS: `brew install dotnet`
@@ -163,6 +165,9 @@ celldict2txt/
 ## 故障排除
 
 ### 1. 转换器无法执行
+#### 兼容性
+lib/imewlconverter MACOS x64可运行，ARM版本请移步 https://github.com/studyzy/imewlconverter/releases 覆盖即可
+
 ```bash
 # 检查文件权限
 ls -la lib/imewlconverter/ImeWlConverterCmd
@@ -170,6 +175,7 @@ ls -la lib/imewlconverter/ImeWlConverterCmd
 # 添加执行权限
 chmod +x lib/imewlconverter/ImeWlConverterCmd
 ```
+
 
 ### 2. .NET运行时缺失
 - 安装.NET 8.0 Runtime
